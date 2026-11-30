@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:27:10.373Z",
+  "updatedAt": "2026-11-30T18:59:13.098Z",
   "company": {
     "name": "קבוצת מיי טאון בע\"מ",
     "tase": 2449,
@@ -25,16 +25,16 @@
     "bond-quote": {
       "title": "ציטוט אג״ח סדרה א׳",
       "data": {
-        "price": 92.81,
-        "yieldGross": 14.56,
-        "yieldNet": 13.13,
-        "duration": 1.39,
-        "adjustedGross": 101.17,
-        "adjustedNet": 101,
-        "yearsToMaturity": 1.49,
-        "govSpread": 11.59
+        "price": 92.71,
+        "yieldGross": 14.69,
+        "yieldNet": 13.24,
+        "duration": 1.38,
+        "adjustedGross": 101.23,
+        "adjustedNet": 101.05,
+        "yearsToMaturity": 1.48,
+        "govSpread": 11.67
       },
-      "fetchedAt": "2026-11-29T15:27:10.373Z",
+      "fetchedAt": "2026-11-30T18:59:13.098Z",
       "stale": false,
       "via": "ביזפורטל · טבלת ביצועים",
       "error": null
@@ -43,22 +43,34 @@
       "title": "כתבות שפורסמו",
       "data": [
         {
+          "title": "קבוצת מיי טאון מאיצה את ההתרחבות: מגיעה לרוב דרוש בשני מתחמי ענק בגבעתיים ובחדרה בתוך כחמישה שבועות - פאנדר",
+          "date": "Mon, 30 Nov 2026 07:29:17 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3YzQ2U0RISzRIakZ2eGxXRXE3dDVRSkVSM0ZoY1lWUFlNTGdVRUR0ZWlZZHpLSTNNcUkyVk4zUWRwWGliZlA1NWFNUFJnY3Vv?oc=5",
+          "source": "פאנדר"
+        },
+        {
+          "title": "220 דירות בגבעתיים ובחדרה: מיי טאון השיגה רוב דרוש בשני מתחמי התחדשות - מרכז הנדל\"ן",
+          "date": "Mon, 30 Nov 2026 07:50:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80Rm80eWNaNVExbzZqMEZWaGQwemJ1SU1GRHByRFpRQzhJUVVJa2Z5cS1ZeUE5QUUtbFNyVWpzMWdLRWwwMVpVc1FDUWtQYVUzdUJPTDZNSQ?oc=5",
+          "source": "מרכז הנדל\"ן"
+        },
+        {
           "title": "חמישה פרויקטים ו-250 מיליון שקל: מיי טאון יוצאת לביצוע בתל אביב - היום",
           "date": "Wed, 25 Nov 2026 10:28:32 GMT",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBld0ppUU8xZ2Z2cGdqU3VfN2FjTzdMNXFtbHE4SjdpTHRfd1AtQjZYM1VxOTRIdWN2NXJFdXRJOTlSUEtkODhvd3FtUVJ6amRKNXdqMVNhcjJoLW9iaG9IWmxxVEdONzBUdFNSLW80QzRFdW5SSWc?oc=5",
           "source": "היום"
         },
         {
-          "title": "מה שלא נעשה ב-30 שנה, עשתה קבוצת מיי טאון בשנתיים - פאנדר",
-          "date": "Thu, 28 May 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTLTNJVXFTc3R3TVZTZTExOWNGOVdPTy12LUNuRGZqSndfUm9GMjZqdVJIR1pMRzctajhKd2I1bmp2Y2FrSVZvUjYtM0xVeGN6?oc=5",
-          "source": "פאנדר"
-        },
-        {
           "title": "דירה אחת ברבעון: המכירות בתל אביב נעצרו, מיי טאון מצמצמת הפסדים - ice (אייס)",
           "date": "Tue, 24 Nov 2026 10:08:06 GMT",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CVC1xYmlEcXMxTnBCcjlvbUgxSWw0aFVRSGsyMm5JQzNYYXdWN3lsbFZxTGpCNW5nX0p2RW1pZ3MtaVZ6ODc1UEN5bXRRQzNBVkFBSmVGZk1NdzdqUUdBZ3l6MA?oc=5",
           "source": "ice (אייס)"
+        },
+        {
+          "title": "מה שלא נעשה ב-30 שנה, עשתה קבוצת מיי טאון בשנתיים - פאנדר",
+          "date": "Thu, 28 May 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTLTNJVXFTc3R3TVZTZTExOWNGOVdPTy12LUNuRGZqSndfUm9GMjZqdVJIR1pMRzctajhKd2I1bmp2Y2FrSVZvUjYtM0xVeGN6?oc=5",
+          "source": "פאנדר"
         },
         {
           "title": "קבוצת רוכשים קנתה 15 דירות בפרויקט \"מיי-טאון\" בקריית מלאכי. זה הסכום ששולם - מרכז הנדל\"ן",
@@ -73,9 +85,9 @@
           "source": "מעריב"
         },
         {
-          "title": "אחרי 30 שנה: הפרויקט שנתקע בקריית מלאכי סוף סוף יוצא לדרך - היום",
-          "date": "Wed, 27 May 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CWDVGN0YwWldHOXJXa1VXTWFldmRzczBPekxnMXZqVnZfZXFTNlZSN2MySzVXWVZhV29IN2hKWTFnLWc5dHlLc0ZhaGl2S1BWVEJnMHVVQ242c3NXY0J2N200R1U4cmhSeUNwN3I2TG5ta0VtYUE?oc=5",
+          "title": "מיי טאון: תושבי חוץ דוחים עסקאות במיליוני שקלים לאחרי הבחירות לכנסת - היום",
+          "date": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nSXpObkROMnBJSkRyVWxsVW5tNXBXa1NLRjUtZU0wZWp1MktrV0lZcnhUdVAzMG5KTVhkU0Z3X2FraVMzSDhzSUVyZXI2c2swcEZvNEo2QjJDdmtjcGVudXg4aDdTTFdVRE9ScnFZSF9CVy1wQkE?oc=5",
           "source": "היום"
         },
         {
@@ -91,16 +103,16 @@
           "source": "גלובס"
         },
         {
-          "title": "קבוצת מיי טאון מדווחת על תוצאות הרבעון הראשון: הכנסות צפויות של 7.3 מיליארד ₪ ממאגר הפרויקטים מאת Investing.com - Investing.com",
-          "date": "Thu, 28 May 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKWldQTGxYN1owcVkzaTQwTFBDQXUyVFBoam5fd3VtZVpsWThsTGdzNldxM2VXdnpOcWZLbnVtc2xDUWIwdHFNMVdKMXllai1ibm5JU2RES0pWTGluWFVyRHZCSjZJRVdTVGdxYnpXaEhWZw?oc=5",
-          "source": "Investing.com"
-        },
-        {
           "title": "ניצלה סכסוך שותפים: קבוצת גבאי השתלטה על חברת הבת של קבוצת מאי טאון - TheMarker",
           "date": "Wed, 20 Nov 2024 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWW9sSkJYbGdXNlMyN0xNRkdLV2JicGl5blRWbWRBUEx2OUhJRG9wS3hGTjJlZGJ1X3NCVjlZUHRVb3FTc2tGWVB3NDRDbU83eHZzeWo1YWx4Qm9HN3ppZm05RXlBVF9HcnNhMEJNZ1RvcHd3Ul9pczBtdklmcnUxdXBSNmY0c1lhTUZhNUJuQWNLV0NQdklsanotLXF5eEFLV3ZnanZYQQ?oc=5",
           "source": "TheMarker"
+        },
+        {
+          "title": "אחרי 30 שנה: הפרויקט שנתקע בקריית מלאכי סוף סוף יוצא לדרך - היום",
+          "date": "Wed, 27 May 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CWDVGN0YwWldHOXJXa1VXTWFldmRzczBPekxnMXZqVnZfZXFTNlZSN2MySzVXWVZhV29IN2hKWTFnLWc5dHlLc0ZhaGl2S1BWVEJnMHVVQ242c3NXY0J2N200R1U4cmhSeUNwN3I2TG5ta0VtYUE?oc=5",
+          "source": "היום"
         },
         {
           "title": "בפחות מ-24 שעות: החברה שמכרה 15 דירות בפרויקט אחד - ice (אייס)",
@@ -109,16 +121,16 @@
           "source": "ice (אייס)"
         },
         {
-          "title": "גיוס אג\"ח ראשון ל-MY TOWN: גייסה 62 מיליון שקל עם ביקושים של מעל 150 מלש\"ח - מרכז הנדל\"ן",
-          "date": "Wed, 04 Dec 2024 08:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xaWxNQnAxbFduM2ZVcW1IRkdiN2swa3haZGE5Q3VIZTJFTWh4c1FIb1JwZ1ZMRmlOSU1hQ1VubTFKRXl5Y2dsMU5BVE51MTJVNWktUUtYTQ?oc=5",
-          "source": "מרכז הנדל\"ן"
-        },
-        {
           "title": "הצלחה חלקית: מכרז קרקע ל-50 דירות בחריש נותר ללא הצעות - גלובס",
           "date": "Wed, 20 Nov 2024 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ycGktR3pGSU0zb1pxcUItNTlLMnRoOWUzWXdpTGlabHBCdmNwM240blRoQ2IxS0ZSaXFjM2Vid2ozcFhhd0FpV20wQ3VDZkxMZlNzM3gtOEMta0Q2bmQ0WWxXWWx3a1R3?oc=5",
           "source": "גלובס"
+        },
+        {
+          "title": "גיוס אג\"ח ראשון ל-MY TOWN: גייסה 62 מיליון שקל עם ביקושים של מעל 150 מלש\"ח - מרכז הנדל\"ן",
+          "date": "Wed, 04 Dec 2024 08:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xaWxNQnAxbFduM2ZVcW1IRkdiN2swa3haZGE5Q3VIZTJFTWh4c1FIb1JwZ1ZMRmlOSU1hQ1VubTFKRXl5Y2dsMU5BVE51MTJVNWktUUtYTQ?oc=5",
+          "source": "מרכז הנדל\"ן"
         },
         {
           "title": "רמת אביב הישנה מתחדשת: שיכון ובינוי ומיי טאון ייבנו 150 דירות - מרכז הנדל\"ן",
@@ -145,7 +157,7 @@
           "source": "ice (אייס)"
         }
       ],
-      "fetchedAt": "2026-11-29T15:27:10.373Z",
+      "fetchedAt": "2026-11-30T18:59:13.098Z",
       "stale": false,
       "via": "Google News RSS",
       "error": null
