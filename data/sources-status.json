@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-02T02:05:53.527Z",
+  "ranAt": "2026-12-03T06:59:56.663Z",
   "env": "GitHub Actions",
   "results": [
     {
@@ -15,14 +15,14 @@
           "candidate": "mayaapi · company/reports",
           "url": "https://mayaapi.tase.co.il/api/company/reports?companyId=2449&lang=he",
           "status": 503,
-          "ms": 15090,
+          "ms": 15704,
           "result": "HTTP שגוי"
         },
         {
           "candidate": "mayaapi · v1/company/reports",
           "url": "https://mayaapi.tase.co.il/api/v1/company/reports?companyId=2449&lang=he",
           "status": 403,
-          "ms": 673,
+          "ms": 667,
           "result": "HTTP שגוי"
         }
       ]
@@ -40,7 +40,7 @@
           "candidate": "magna · חיפוש לפי ח.פ.",
           "url": "https://www.magna.isa.gov.il/api/reports/search?corporateNumber=514444660&pageSize=30",
           "status": 403,
-          "ms": 249,
+          "ms": 149,
           "result": "HTTP שגוי"
         },
         {
@@ -65,8 +65,8 @@
           "candidate": "ביזפורטל · טבלת ביצועים",
           "url": "https://www.bizportal.co.il/bonds/quote/generalview/1214626",
           "status": 200,
-          "bytes": 216716,
-          "ms": 433,
+          "bytes": 229227,
+          "ms": 331,
           "result": "הצליח"
         }
       ]
@@ -78,14 +78,14 @@
       "blockedOnCI": null,
       "ok": true,
       "via": "Google News RSS",
-      "count": 19,
+      "count": 21,
       "attempts": [
         {
           "candidate": "Google News RSS",
           "url": "https://news.google.com/rss/search?q=%22%D7%A7%D7%91%D7%95%D7%A6%D7%AA%20%D7%9E%D7%99%D7%99%20%D7%98%D7%90%D7%95%D7%9F%22&hl=he&gl=IL&ceid=IL:he",
           "status": 200,
-          "bytes": 19855,
-          "ms": 315,
+          "bytes": 21905,
+          "ms": 228,
           "result": "הצליח"
         }
       ]
