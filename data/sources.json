@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:33:05.234Z",
+  "updatedAt": "2026-12-07T19:03:51.732Z",
   "company": {
     "name": "קבוצת מיי טאון בע\"מ",
     "tase": 2449,
@@ -26,15 +26,15 @@
       "title": "ציטוט אג״ח סדרה א׳",
       "data": {
         "price": 93,
-        "yieldGross": 14.52,
-        "yieldNet": 13.07,
-        "duration": 1.37,
-        "adjustedGross": 101.32,
-        "adjustedNet": 101.12,
-        "yearsToMaturity": 1.47,
-        "govSpread": 11.42
+        "yieldGross": 14.61,
+        "yieldNet": 13.15,
+        "duration": 1.36,
+        "adjustedGross": 101.38,
+        "adjustedNet": 101.17,
+        "yearsToMaturity": 1.46,
+        "govSpread": 11.52
       },
-      "fetchedAt": "2026-12-06T15:33:05.234Z",
+      "fetchedAt": "2026-12-07T19:03:51.732Z",
       "stale": false,
       "via": "ביזפורטל · טבלת ביצועים",
       "error": null
@@ -49,16 +49,16 @@
           "source": "פאנדר"
         },
         {
-          "title": "מיי טאון מקדמת מימון לחמישה פרויקטים בתל אביב וביפו - תל אביב אונליין",
-          "date": "Tue, 01 Dec 2026 05:40:48 GMT",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzdOSkt5VFA4VUVTWlpvU3B0Y3Fsa2ZqQ0lFRTROelVMTDYzOUZ5cjVTY3NrYmV5VEhPT29tLXR3a09VSmdSczZWWWNpTmk1MnJObHczQjRMdjA1ZHpJYmdGY2lvTVpmSEs1TU5Ya0FMRW02RWk4Rmtob01NS3E2MXBzczNYbk1yQkRrTGhQNUVhUlpDYkpldE5OaXNHMEU?oc=5",
-          "source": "תל אביב אונליין"
-        },
-        {
           "title": "חמישה פרויקטים ו-250 מיליון שקל: מיי טאון יוצאת לביצוע בתל אביב - היום",
           "date": "Wed, 25 Nov 2026 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBld0ppUU8xZ2Z2cGdqU3VfN2FjTzdMNXFtbHE4SjdpTHRfd1AtQjZYM1VxOTRIdWN2NXJFdXRJOTlSUEtkODhvd3FtUVJ6amRKNXdqMVNhcjJoLW9iaG9IWmxxVEdONzBUdFNSLW80QzRFdW5SSWc?oc=5",
           "source": "היום"
+        },
+        {
+          "title": "מיי טאון מקדמת מימון לחמישה פרויקטים בתל אביב וביפו - תל אביב אונליין",
+          "date": "Tue, 01 Dec 2026 05:40:48 GMT",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzdOSkt5VFA4VUVTWlpvU3B0Y3Fsa2ZqQ0lFRTROelVMTDYzOUZ5cjVTY3NrYmV5VEhPT29tLXR3a09VSmdSczZWWWNpTmk1MnJObHczQjRMdjA1ZHpJYmdGY2lvTVpmSEs1TU5Ya0FMRW02RWk4Rmtob01NS3E2MXBzczNYbk1yQkRrTGhQNUVhUlpDYkpldE5OaXNHMEU?oc=5",
+          "source": "תל אביב אונליין"
         },
         {
           "title": "מה שלא נעשה ב-30 שנה, עשתה קבוצת מיי טאון בשנתיים - פאנדר",
@@ -91,16 +91,16 @@
           "source": "היום"
         },
         {
-          "title": "במחיר שיא: דירת הגן שנמכרה במרכז ב-11 מיליון שקל - ice (אייס)",
-          "date": "Tue, 25 Aug 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzc1pIV1d5bl9Ub0RnREwyWE9HZUdGV2ZVNjdUNF94QnA5TVYyMzJfUXZlYnVTd0RKd252bHVURnd1NS05WWlGM2hfalUybFdQakg3SmY4Q0NXdXNOZFF0X2dERQ?oc=5",
-          "source": "ice (אייס)"
-        },
-        {
           "title": "במינוף נמוך ורק עם חצי מיליון שקל בקופה: חברת הבנייה שרוצה לגייס אג\"ח - גלובס",
           "date": "Mon, 04 Nov 2024 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxUVpTSXlxcVNyQk44RzFfd2liQU16endxWEpuMEdjQzdQT1pKRU85bGJKdFhVOWQ4a28yVW1SRlVnNVVRU2Z1LU5FaWxxRHFuT3EtM2xTVXdmT3pKV0s1RWlYZHREZ3Bt?oc=5",
           "source": "גלובס"
+        },
+        {
+          "title": "בפחות מ-24 שעות: החברה שמכרה 15 דירות בפרויקט אחד - ice.co.il",
+          "date": "Thu, 26 Mar 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTzFfbmJlMnB3ejZJLUN1dHNwTXZ2dXV6TndnaDhWcFQyU25tWUJYQm94TUg2N2VYNTZpb3JuQ3VBczVlbHZLWVRCZXRwSXR2YlN5dWF3MnU0S1F0akZLNEdPbw?oc=5",
+          "source": "ice.co.il"
         },
         {
           "title": "ניצלה סכסוך שותפים: קבוצת גבאי השתלטה על חברת הבת של קבוצת מאי טאון - TheMarker",
@@ -109,16 +109,16 @@
           "source": "TheMarker"
         },
         {
+          "title": "התחדשות עירונית פורצת דרך בקריית מלאכי - כלכליסט",
+          "date": "Wed, 10 Dec 2025 08:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TdzZjNFNFTGNoTjZ0YnY4TFJ1Rm12SENrWVdfZXJ0cndZNm1hS2FRWnNJSE5MVG5TZkl1SXFudEtzVmx5V0RNdkRHMDFKT2xDOVU1UU9JNXhjUQ?oc=5",
+          "source": "כלכליסט"
+        },
+        {
           "title": "אחרי 30 שנה: הפרויקט שנתקע בקריית מלאכי סוף סוף יוצא לדרך - היום",
           "date": "Wed, 27 May 2026 07:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CWDVGN0YwWldHOXJXa1VXTWFldmRzczBPekxnMXZqVnZfZXFTNlZSN2MySzVXWVZhV29IN2hKWTFnLWc5dHlLc0ZhaGl2S1BWVEJnMHVVQ242c3NXY0J2N200R1U4cmhSeUNwN3I2TG5ta0VtYUE?oc=5",
           "source": "היום"
-        },
-        {
-          "title": "בפחות מ-24 שעות: החברה שמכרה 15 דירות בפרויקט אחד - ice.co.il",
-          "date": "Thu, 26 Mar 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTzFfbmJlMnB3ejZJLUN1dHNwTXZ2dXV6TndnaDhWcFQyU25tWUJYQm94TUg2N2VYNTZpb3JuQ3VBczVlbHZLWVRCZXRwSXR2YlN5dWF3MnU0S1F0akZLNEdPbw?oc=5",
-          "source": "ice.co.il"
         },
         {
           "title": "גיוס אג\"ח ראשון ל-MY TOWN: גייסה 62 מיליון שקל עם ביקושים של מעל 150 מלש\"ח - מרכז הנדל\"ן",
@@ -139,10 +139,10 @@
           "source": "מרכז הנדל\"ן"
         },
         {
-          "title": "732 מיליון ש\"ח בדרך לקריית מלאכי: המיזם שישנה את פני העיר - ice (אייס)",
+          "title": "732 מיליון ש\"ח בדרך לקריית מלאכי: המיזם שישנה את פני העיר - ice.co.il",
           "date": "Thu, 27 Nov 2025 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIbVJkM1NMYkkwT1otc0JQYjVfR2pCcTZMa29ZMkRMZmp1d3JOdzJJWlpwcUV4UzBNelNfUmJOZVFFZGVZbERTVGhWZkE4aHlmMGNTNUxhVUpLeGplZ3dvZ18zOA?oc=5",
-          "source": "ice (אייס)"
+          "source": "ice.co.il"
         },
         {
           "title": "42 מיליון שקל על הכף: ביהמ\"ש קיבל את בקשת מיי טאון לעיכוב הליכים בתביעת גבאי נגדה - מרכז הנדל\"ן",
@@ -157,7 +157,7 @@
           "source": "אייס"
         }
       ],
-      "fetchedAt": "2026-12-06T15:33:05.234Z",
+      "fetchedAt": "2026-12-07T19:03:51.732Z",
       "stale": false,
       "via": "Google News RSS",
       "error": null
