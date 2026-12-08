@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:03:51.732Z",
+  "updatedAt": "2026-12-08T18:08:03.128Z",
   "company": {
     "name": "קבוצת מיי טאון בע\"מ",
     "tase": 2449,
@@ -35,9 +35,9 @@
         "govSpread": 11.52
       },
       "fetchedAt": "2026-12-07T19:03:51.732Z",
-      "stale": false,
+      "stale": true,
       "via": "ביזפורטל · טבלת ביצועים",
-      "error": null
+      "error": "ביזפורטל · טבלת ביצועים: HTTP שגוי"
     },
     "news": {
       "title": "כתבות שפורסמו",
@@ -49,22 +49,16 @@
           "source": "פאנדר"
         },
         {
-          "title": "חמישה פרויקטים ו-250 מיליון שקל: מיי טאון יוצאת לביצוע בתל אביב - היום",
-          "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBld0ppUU8xZ2Z2cGdqU3VfN2FjTzdMNXFtbHE4SjdpTHRfd1AtQjZYM1VxOTRIdWN2NXJFdXRJOTlSUEtkODhvd3FtUVJ6amRKNXdqMVNhcjJoLW9iaG9IWmxxVEdONzBUdFNSLW80QzRFdW5SSWc?oc=5",
-          "source": "היום"
+          "title": "מה שלא נעשה ב-30 שנה, עשתה קבוצת מיי טאון בשנתיים - פאנדר",
+          "date": "Thu, 28 May 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTLTNJVXFTc3R3TVZTZTExOWNGOVdPTy12LUNuRGZqSndfUm9GMjZqdVJIR1pMRzctajhKd2I1bmp2Y2FrSVZvUjYtM0xVeGN6?oc=5",
+          "source": "פאנדר"
         },
         {
           "title": "מיי טאון מקדמת מימון לחמישה פרויקטים בתל אביב וביפו - תל אביב אונליין",
           "date": "Tue, 01 Dec 2026 05:40:48 GMT",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzdOSkt5VFA4VUVTWlpvU3B0Y3Fsa2ZqQ0lFRTROelVMTDYzOUZ5cjVTY3NrYmV5VEhPT29tLXR3a09VSmdSczZWWWNpTmk1MnJObHczQjRMdjA1ZHpJYmdGY2lvTVpmSEs1TU5Ya0FMRW02RWk4Rmtob01NS3E2MXBzczNYbk1yQkRrTGhQNUVhUlpDYkpldE5OaXNHMEU?oc=5",
           "source": "תל אביב אונליין"
-        },
-        {
-          "title": "מה שלא נעשה ב-30 שנה, עשתה קבוצת מיי טאון בשנתיים - פאנדר",
-          "date": "Thu, 28 May 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTLTNJVXFTc3R3TVZTZTExOWNGOVdPTy12LUNuRGZqSndfUm9GMjZqdVJIR1pMRzctajhKd2I1bmp2Y2FrSVZvUjYtM0xVeGN6?oc=5",
-          "source": "פאנדר"
         },
         {
           "title": "קבוצת רוכשים קנתה 15 דירות בפרויקט \"מיי-טאון\" בקריית מלאכי. זה הסכום ששולם - מרכז הנדל\"ן",
@@ -79,15 +73,21 @@
           "source": "ice (אייס)"
         },
         {
+          "title": "מיי טאון: תושבי חוץ דוחים עסקאות במיליוני שקלים לאחרי הבחירות לכנסת - היום",
+          "date": "Tue, 22 Sep 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nSXpObkROMnBJSkRyVWxsVW5tNXBXa1NLRjUtZU0wZWp1MktrV0lZcnhUdVAzMG5KTVhkU0Z3X2FraVMzSDhzSUVyZXI2c2swcEZvNEo2QjJDdmtjcGVudXg4aDdTTFdVRE9ScnFZSF9CVy1wQkE?oc=5",
+          "source": "היום"
+        },
+        {
           "title": "בקומה ה-21 בעיר המפתיעה: נמכר הפנטהאוז היקר ביותר אי פעם ב-3.4 מיליון שקל - מעריב",
           "date": "Thu, 23 Apr 2026 07:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LYVhySDVvckhEYkdWdFVFWk10bndSOW41WWhYVXloX2dPOWpZaWVaRWNhTV9kWjA1bzR2dXQ0X2M5Y2F1bm9nYnF0VzVrdm41cVpYZWNlY25NdkRvNGlzY2JHTHJ2WndTS2I0?oc=5",
           "source": "מעריב"
         },
         {
-          "title": "מיי טאון: תושבי חוץ דוחים עסקאות במיליוני שקלים לאחרי הבחירות לכנסת - היום",
-          "date": "Tue, 22 Sep 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nSXpObkROMnBJSkRyVWxsVW5tNXBXa1NLRjUtZU0wZWp1MktrV0lZcnhUdVAzMG5KTVhkU0Z3X2FraVMzSDhzSUVyZXI2c2swcEZvNEo2QjJDdmtjcGVudXg4aDdTTFdVRE9ScnFZSF9CVy1wQkE?oc=5",
+          "title": "אחרי 30 שנה: הפרויקט שנתקע בקריית מלאכי סוף סוף יוצא לדרך - היום",
+          "date": "Wed, 27 May 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CWDVGN0YwWldHOXJXa1VXTWFldmRzczBPekxnMXZqVnZfZXFTNlZSN2MySzVXWVZhV29IN2hKWTFnLWc5dHlLc0ZhaGl2S1BWVEJnMHVVQ242c3NXY0J2N200R1U4cmhSeUNwN3I2TG5ta0VtYUE?oc=5",
           "source": "היום"
         },
         {
@@ -113,12 +113,6 @@
           "date": "Wed, 10 Dec 2025 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TdzZjNFNFTGNoTjZ0YnY4TFJ1Rm12SENrWVdfZXJ0cndZNm1hS2FRWnNJSE5MVG5TZkl1SXFudEtzVmx5V0RNdkRHMDFKT2xDOVU1UU9JNXhjUQ?oc=5",
           "source": "כלכליסט"
-        },
-        {
-          "title": "אחרי 30 שנה: הפרויקט שנתקע בקריית מלאכי סוף סוף יוצא לדרך - היום",
-          "date": "Wed, 27 May 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CWDVGN0YwWldHOXJXa1VXTWFldmRzczBPekxnMXZqVnZfZXFTNlZSN2MySzVXWVZhV29IN2hKWTFnLWc5dHlLc0ZhaGl2S1BWVEJnMHVVQ242c3NXY0J2N200R1U4cmhSeUNwN3I2TG5ta0VtYUE?oc=5",
-          "source": "היום"
         },
         {
           "title": "גיוס אג\"ח ראשון ל-MY TOWN: גייסה 62 מיליון שקל עם ביקושים של מעל 150 מלש\"ח - מרכז הנדל\"ן",
@@ -157,7 +151,7 @@
           "source": "אייס"
         }
       ],
-      "fetchedAt": "2026-12-07T19:03:51.732Z",
+      "fetchedAt": "2026-12-08T18:08:03.128Z",
       "stale": false,
       "via": "Google News RSS",
       "error": null
