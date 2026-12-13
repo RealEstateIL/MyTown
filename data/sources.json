@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:27:37.108Z",
+  "updatedAt": "2026-12-13T21:21:03.511Z",
   "company": {
     "name": "קבוצת מיי טאון בע\"מ",
     "tase": 2449,
@@ -43,28 +43,10 @@
       "title": "כתבות שפורסמו",
       "data": [
         {
-          "title": "קבוצת מיי טאון מאיצה את ההתרחבות: מגיעה לרוב דרוש בשני מתחמי ענק בגבעתיים ובחדרה בתוך כחמישה שבועות - פאנדר",
-          "date": "Mon, 30 Nov 2026 07:29:17 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3YzQ2U0RISzRIakZ2eGxXRXE3dDVRSkVSM0ZoY1lWUFlNTGdVRUR0ZWlZZHpLSTNNcUkyVk4zUWRwWGliZlA1NWFNUFJnY3Vv?oc=5",
-          "source": "פאנדר"
-        },
-        {
           "title": "חמישה פרויקטים ו-250 מיליון שקל: מיי טאון יוצאת לביצוע בתל אביב - היום",
           "date": "Wed, 25 Nov 2026 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBld0ppUU8xZ2Z2cGdqU3VfN2FjTzdMNXFtbHE4SjdpTHRfd1AtQjZYM1VxOTRIdWN2NXJFdXRJOTlSUEtkODhvd3FtUVJ6amRKNXdqMVNhcjJoLW9iaG9IWmxxVEdONzBUdFNSLW80QzRFdW5SSWc?oc=5",
           "source": "היום"
-        },
-        {
-          "title": "קבוצת רוכשים קנתה 15 דירות בפרויקט \"מיי-טאון\" בקריית מלאכי. זה הסכום ששולם - מרכז הנדל\"ן",
-          "date": "Thu, 26 Mar 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmaGYzUXlDd21zYnNIemkwUnp5RmJVeGx0VEI0Z2NYeDM2THc1Nmk1alBlY1haV2taRVpfRjl4RXhTS0RybnRvZlBSdGdISnVfMjIybTdCOA?oc=5",
-          "source": "מרכז הנדל\"ן"
-        },
-        {
-          "title": "מיי טאון מקדמת מימון לחמישה פרויקטים בתל אביב וביפו - תל אביב אונליין",
-          "date": "Tue, 01 Dec 2026 05:40:48 GMT",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzdOSkt5VFA4VUVTWlpvU3B0Y3Fsa2ZqQ0lFRTROelVMTDYzOUZ5cjVTY3NrYmV5VEhPT29tLXR3a09VSmdSczZWWWNpTmk1MnJObHczQjRMdjA1ZHpJYmdGY2lvTVpmSEs1TU5Ya0FMRW02RWk4Rmtob01NS3E2MXBzczNYbk1yQkRrTGhQNUVhUlpDYkpldE5OaXNHMEU?oc=5",
-          "source": "תל אביב אונליין"
         },
         {
           "title": "מה שלא נעשה ב-30 שנה, עשתה קבוצת מיי טאון בשנתיים - פאנדר",
@@ -73,16 +55,28 @@
           "source": "פאנדר"
         },
         {
-          "title": "בקומה ה-21 בעיר המפתיעה: נמכר הפנטהאוז היקר ביותר אי פעם ב-3.4 מיליון שקל - מעריב",
-          "date": "Thu, 23 Apr 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LYVhySDVvckhEYkdWdFVFWk10bndSOW41WWhYVXloX2dPOWpZaWVaRWNhTV9kWjA1bzR2dXQ0X2M5Y2F1bm9nYnF0VzVrdm41cVpYZWNlY25NdkRvNGlzY2JHTHJ2WndTS2I0?oc=5",
-          "source": "מעריב"
+          "title": "קבוצת רוכשים קנתה 15 דירות בפרויקט \"מיי-טאון\" בקריית מלאכי. זה הסכום ששולם - מרכז הנדל\"ן",
+          "date": "Thu, 26 Mar 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmaGYzUXlDd21zYnNIemkwUnp5RmJVeGx0VEI0Z2NYeDM2THc1Nmk1alBlY1haV2taRVpfRjl4RXhTS0RybnRvZlBSdGdISnVfMjIybTdCOA?oc=5",
+          "source": "מרכז הנדל\"ן"
         },
         {
           "title": "למרות תקופה מאתגרת בשוק הנדל\"ן: מיי טאון יוצאת לביצוע בחמישה פרויקטים במקביל בתל אביב - פאנדר",
           "date": "Wed, 25 Nov 2026 05:52:50 GMT",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RaEEycGdjaHR0M0tkUlhwWnBUSTNRX2xVUWljNFRxX3dSdEprdEY2ZkdmTHFNLXZnNFB2a0JHZEx2UmVoVHFhZ0M0MU5ic1pU?oc=5",
           "source": "פאנדר"
+        },
+        {
+          "title": "מיי טאון מקדמת מימון לחמישה פרויקטים בתל אביב וביפו - תל אביב אונליין",
+          "date": "Tue, 01 Dec 2026 05:40:48 GMT",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzdOSkt5VFA4VUVTWlpvU3B0Y3Fsa2ZqQ0lFRTROelVMTDYzOUZ5cjVTY3NrYmV5VEhPT29tLXR3a09VSmdSczZWWWNpTmk1MnJObHczQjRMdjA1ZHpJYmdGY2lvTVpmSEs1TU5Ya0FMRW02RWk4Rmtob01NS3E2MXBzczNYbk1yQkRrTGhQNUVhUlpDYkpldE5OaXNHMEU?oc=5",
+          "source": "תל אביב אונליין"
+        },
+        {
+          "title": "בקומה ה-21 בעיר המפתיעה: נמכר הפנטהאוז היקר ביותר אי פעם ב-3.4 מיליון שקל - מעריב",
+          "date": "Thu, 23 Apr 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LYVhySDVvckhEYkdWdFVFWk10bndSOW41WWhYVXloX2dPOWpZaWVaRWNhTV9kWjA1bzR2dXQ0X2M5Y2F1bm9nYnF0VzVrdm41cVpYZWNlY25NdkRvNGlzY2JHTHJ2WndTS2I0?oc=5",
+          "source": "מעריב"
         },
         {
           "title": "מיי טאון: תושבי חוץ דוחים עסקאות במיליוני שקלים לאחרי הבחירות לכנסת - היום",
@@ -145,12 +139,6 @@
           "source": "ice (אייס)"
         },
         {
-          "title": "בפחות מ-24 שעות: החברה שמכרה 15 דירות בפרויקט אחד - ice.co.il",
-          "date": "Thu, 26 Mar 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTzFfbmJlMnB3ejZJLUN1dHNwTXZ2dXV6TndnaDhWcFQyU25tWUJYQm94TUg2N2VYNTZpb3JuQ3VBczVlbHZLWVRCZXRwSXR2YlN5dWF3MnU0S1F0akZLNEdPbw?oc=5",
-          "source": "ice.co.il"
-        },
-        {
           "title": "יובל שרף קוטפת קמפיין במיליונים: זה הג'וב היוקרתי בחברת הנדל\"ן - אייס",
           "date": "Sun, 15 Feb 2026 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpZ1VSVlIyYm4zZTltdDRjdDF5U1J0czhEVVBLb1p6Sm1hUFVLWHhQeXFIR29mbElkdWdrbi1adWZjLVRyVGlMczNDVG9RT2F5WVJDNG1kcjBjQ1VncHV1MHJZSEN0LWpxZ0dXSWpiQWJKQQ?oc=5",
@@ -163,7 +151,7 @@
           "source": "ice.co.il"
         }
       ],
-      "fetchedAt": "2026-12-10T22:27:37.108Z",
+      "fetchedAt": "2026-12-13T21:21:03.511Z",
       "stale": false,
       "via": "Google News RSS",
       "error": null
