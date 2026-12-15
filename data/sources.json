@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:21:03.511Z",
+  "updatedAt": "2026-12-15T01:23:48.645Z",
   "company": {
     "name": "קבוצת מיי טאון בע\"מ",
     "tase": 2449,
@@ -152,9 +152,9 @@
         }
       ],
       "fetchedAt": "2026-12-13T21:21:03.511Z",
-      "stale": false,
+      "stale": true,
       "via": "Google News RSS",
-      "error": null
+      "error": "Google News RSS: HTTP שגוי | ביזפורטל · חיפוש: HTTP שגוי"
     }
   },
   "xbrlOnDisk": {
