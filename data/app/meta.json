@@ -138,7 +138,7 @@
   },
   "derivedFrom": {
     "source": "data/financials.json · XBRL מגנא",
-    "at": "2026-12-16T02:13:02.772Z",
+    "at": "2026-12-16T17:03:28.591Z",
     "fields": [
       "base.totalAssets",
       "base.equityConsolidated",
