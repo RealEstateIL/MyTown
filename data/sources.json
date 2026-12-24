@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:36:25.488Z",
+  "updatedAt": "2026-12-24T13:41:55.002Z",
   "company": {
     "name": "קבוצת מיי טאון בע\"מ",
     "tase": 2449,
@@ -67,16 +67,16 @@
           "source": "מרכז הנדל\"ן"
         },
         {
+          "title": "מה שלא נעשה ב-30 שנה, עשתה קבוצת מיי טאון בשנתיים - פאנדר",
+          "date": "Thu, 28 May 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTLTNJVXFTc3R3TVZTZTExOWNGOVdPTy12LUNuRGZqSndfUm9GMjZqdVJIR1pMRzctajhKd2I1bmp2Y2FrSVZvUjYtM0xVeGN6?oc=5",
+          "source": "פאנדר"
+        },
+        {
           "title": "דירה אחת ברבעון: המכירות בתל אביב נעצרו, מיי טאון מצמצמת הפסדים - www.ice.co.il",
           "date": "Tue, 24 Nov 2026 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CVC1xYmlEcXMxTnBCcjlvbUgxSWw0aFVRSGsyMm5JQzNYYXdWN3lsbFZxTGpCNW5nX0p2RW1pZ3MtaVZ6ODc1UEN5bXRRQzNBVkFBSmVGZk1NdzdqUUdBZ3l6MA?oc=5",
           "source": "www.ice.co.il"
-        },
-        {
-          "title": "קבוצת מיי טאון מאיצה את ההתרחבות: מגיעה לרוב דרוש בשני מתחמי ענק בגבעתיים ובחדרה בתוך כחמישה שבועות - פאנדר",
-          "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3YzQ2U0RISzRIakZ2eGxXRXE3dDVRSkVSM0ZoY1lWUFlNTGdVRUR0ZWlZZHpLSTNNcUkyVk4zUWRwWGliZlA1NWFNUFJnY3Vv?oc=5",
-          "source": "פאנדר"
         },
         {
           "title": "בקומה ה-21 בעיר המפתיעה: נמכר הפנטהאוז היקר ביותר אי פעם ב-3.4 מיליון שקל - מעריב",
@@ -85,9 +85,9 @@
           "source": "מעריב"
         },
         {
-          "title": "מה שלא נעשה ב-30 שנה, עשתה קבוצת מיי טאון בשנתיים - פאנדר",
-          "date": "Thu, 28 May 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTLTNJVXFTc3R3TVZTZTExOWNGOVdPTy12LUNuRGZqSndfUm9GMjZqdVJIR1pMRzctajhKd2I1bmp2Y2FrSVZvUjYtM0xVeGN6?oc=5",
+          "title": "קבוצת מיי טאון מאיצה את ההתרחבות: מגיעה לרוב דרוש בשני מתחמי ענק בגבעתיים ובחדרה בתוך כחמישה שבועות - פאנדר",
+          "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3YzQ2U0RISzRIakZ2eGxXRXE3dDVRSkVSM0ZoY1lWUFlNTGdVRUR0ZWlZZHpLSTNNcUkyVk4zUWRwWGliZlA1NWFNUFJnY3Vv?oc=5",
           "source": "פאנדר"
         },
         {
@@ -109,12 +109,6 @@
           "source": "גלובס"
         },
         {
-          "title": "בפחות מ-24 שעות: החברה שמכרה 15 דירות בפרויקט אחד - ice.co.il",
-          "date": "Thu, 26 Mar 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTzFfbmJlMnB3ejZJLUN1dHNwTXZ2dXV6TndnaDhWcFQyU25tWUJYQm94TUg2N2VYNTZpb3JuQ3VBczVlbHZLWVRCZXRwSXR2YlN5dWF3MnU0S1F0akZLNEdPbw?oc=5",
-          "source": "ice.co.il"
-        },
-        {
           "title": "ניצלה סכסוך שותפים: קבוצת גבאי השתלטה על חברת הבת של קבוצת מאי טאון - TheMarker",
           "date": "Wed, 20 Nov 2024 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWW9sSkJYbGdXNlMyN0xNRkdLV2JicGl5blRWbWRBUEx2OUhJRG9wS3hGTjJlZGJ1X3NCVjlZUHRVb3FTc2tGWVB3NDRDbU83eHZzeWo1YWx4Qm9HN3ppZm05RXlBVF9HcnNhMEJNZ1RvcHd3Ul9pczBtdklmcnUxdXBSNmY0c1lhTUZhNUJuQWNLV0NQdklsanotLXF5eEFLV3ZnanZYQQ?oc=5",
@@ -127,16 +121,16 @@
           "source": "כלכליסט"
         },
         {
-          "title": "הצלחה חלקית: מכרז קרקע ל-50 דירות בחריש נותר ללא הצעות - גלובס",
-          "date": "Wed, 20 Nov 2024 08:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ycGktR3pGSU0zb1pxcUItNTlLMnRoOWUzWXdpTGlabHBCdmNwM240blRoQ2IxS0ZSaXFjM2Vid2ozcFhhd0FpV20wQ3VDZkxMZlNzM3gtOEMta0Q2bmQ0WWxXWWx3a1R3?oc=5",
-          "source": "גלובס"
-        },
-        {
           "title": "יובל שרף קוטפת קמפיין במיליונים: זה הג'וב היוקרתי בחברת הנדל\"ן - אייס",
           "date": "Sun, 15 Feb 2026 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpZ1VSVlIyYm4zZTltdDRjdDF5U1J0czhEVVBLb1p6Sm1hUFVLWHhQeXFIR29mbElkdWdrbi1adWZjLVRyVGlMczNDVG9RT2F5WVJDNG1kcjBjQ1VncHV1MHJZSEN0LWpxZ0dXSWpiQWJKQQ?oc=5",
           "source": "אייס"
+        },
+        {
+          "title": "הצלחה חלקית: מכרז קרקע ל-50 דירות בחריש נותר ללא הצעות - גלובס",
+          "date": "Wed, 20 Nov 2024 08:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ycGktR3pGSU0zb1pxcUItNTlLMnRoOWUzWXdpTGlabHBCdmNwM240blRoQ2IxS0ZSaXFjM2Vid2ozcFhhd0FpV20wQ3VDZkxMZlNzM3gtOEMta0Q2bmQ0WWxXWWx3a1R3?oc=5",
+          "source": "גלובס"
         },
         {
           "title": "רמת אביב הישנה מתחדשת: שיכון ובינוי ומיי טאון ייבנו 150 דירות - מרכז הנדל\"ן",
@@ -157,10 +151,10 @@
           "source": "מרכז הנדל\"ן"
         }
       ],
-      "fetchedAt": "2026-12-22T13:51:58.570Z",
-      "stale": true,
+      "fetchedAt": "2026-12-24T13:41:55.002Z",
+      "stale": false,
       "via": "Google News RSS",
-      "error": "Google News RSS: HTTP שגוי | ביזפורטל · חיפוש: HTTP שגוי"
+      "error": null
     }
   },
   "xbrlOnDisk": {
