@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:54:04.762Z",
+  "updatedAt": "2026-12-30T14:06:35.521Z",
   "company": {
     "name": "קבוצת מיי טאון בע\"מ",
     "tase": 2449,
@@ -44,7 +44,7 @@
       "data": [
         {
           "title": "100 מטר מהים ב-1.79 מיליון שקל: מיי טאון משיקה פרויקט מגורים בדרום יפו - ביזפורטל",
-          "date": "Sun, 20 Dec 2026 08:04:00 GMT",
+          "date": "Sun, 20 Dec 2026 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fRWtBSFNBdWMxajJUQ19jX0g1dXNMcjM3SkgxWFVGdDBrOVdqOEY3MzAwRUdPOEsxOTZiS3l2ZDNITjBTVWlYQXFBMENmLWI3Qlc0dlNyeGxVX2szZXdFNDRzZHI4Q3Y3eGc3WUdR?oc=5",
           "source": "ביזפורטל"
         },
@@ -97,16 +97,16 @@
           "source": "פאנדר"
         },
         {
-          "title": "בקומה ה-21 בעיר המפתיעה: נמכר הפנטהאוז היקר ביותר אי פעם ב-3.4 מיליון שקל - מעריב",
-          "date": "Thu, 23 Apr 2026 07:00:00 GMT",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LYVhySDVvckhEYkdWdFVFWk10bndSOW41WWhYVXloX2dPOWpZaWVaRWNhTV9kWjA1bzR2dXQ0X2M5Y2F1bm9nYnF0VzVrdm41cVpYZWNlY25NdkRvNGlzY2JHTHJ2WndTS2I0?oc=5",
-          "source": "מעריב"
-        },
-        {
           "title": "במינוף נמוך ורק עם חצי מיליון שקל בקופה: חברת הבנייה שרוצה לגייס אג\"ח - גלובס",
           "date": "Mon, 04 Nov 2024 08:00:00 GMT",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxUVpTSXlxcVNyQk44RzFfd2liQU16endxWEpuMEdjQzdQT1pKRU85bGJKdFhVOWQ4a28yVW1SRlVnNVVRU2Z1LU5FaWxxRHFuT3EtM2xTVXdmT3pKV0s1RWlYZHREZ3Bt?oc=5",
           "source": "גלובס"
+        },
+        {
+          "title": "בקומה ה-21 בעיר המפתיעה: נמכר הפנטהאוז היקר ביותר אי פעם ב-3.4 מיליון שקל - מעריב",
+          "date": "Thu, 23 Apr 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LYVhySDVvckhEYkdWdFVFWk10bndSOW41WWhYVXloX2dPOWpZaWVaRWNhTV9kWjA1bzR2dXQ0X2M5Y2F1bm9nYnF0VzVrdm41cVpYZWNlY25NdkRvNGlzY2JHTHJ2WndTS2I0?oc=5",
+          "source": "מעריב"
         },
         {
           "title": "קבוצת רוכשים קנתה 15 דירות בפרויקט \"מיי-טאון\" בקריית מלאכי. זה הסכום ששולם - מרכז הנדל\"ן",
@@ -175,7 +175,7 @@
           "source": "מרכז הנדל\"ן"
         }
       ],
-      "fetchedAt": "2026-12-29T14:54:04.762Z",
+      "fetchedAt": "2026-12-30T14:06:35.521Z",
       "stale": false,
       "via": "Google News RSS",
       "error": null
